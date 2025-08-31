@@ -1,0 +1,1 @@
+{"root":["./src/app.ts","./src/controllers/authcontroller.ts","./src/db/connectdb.ts","./src/db/models/user.model.ts","./src/mailtrap/mailtrap.config.ts","./src/routes/authroute.ts","./src/utils/generatetokenandsetcookie.ts"],"version":"5.9.2"}
